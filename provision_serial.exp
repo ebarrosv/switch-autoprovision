@@ -1,4 +1,0 @@
-#!/usr/bin/expect -f
-# [PASTE HERE YOUR SERIAL EXPECT SCRIPT WHEN YOU HAVE IT READY]
-# (for now just a placeholder)
-puts "Serial provisioning script placeholder – replace with real one"
