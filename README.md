@@ -13,4 +13,4 @@ pip3 install --break-system-packages selenium chromedriver-autoinstaller
 
 Usually the startup IP is the type 192.168.1.1 so we target those cases.
 Proceed to connect to provisioning lab PC
-Execute by activating source .venv/bin/activate && python prov_web_interactive.py
+Execute by executing source .venv/bin/activate && python prov_web_interactive.py
