@@ -4,13 +4,19 @@ Scripts used in the field to quickly provision and replace failed Allied Telesis
 
 ## Files
 - `prov_web_interactive.py` → Web-managed switches (GS950, GS910, etc.)
-
-## Requirements (Debian/Ubuntu)
+- 
 ```bash
-sudo apt update
-sudo apt install -y chromium-driver expect python3-pip
-pip3 install --break-system-packages selenium chromedriver-autoinstaller
+# System packages (Debian/Ubuntu)
+sudo apt update && sudo apt install -y chromium-chromedriver python3-venv
 
-Usually the startup IP is the type 192.168.1.1 so we target those cases.
-Proceed to connect to provisioning lab PC
-Execute by executing source .venv/bin/activate && python prov_web_interactive.py
+
+# Project setup
+git clone https://github.com/ebarrosv/switch-autoprovision.git
+cd switch-autoprovision
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+
+# Run (default target: 192.168.1.1 – direct console cable or isolated VLAN)
+python prov_web_interactive.py
